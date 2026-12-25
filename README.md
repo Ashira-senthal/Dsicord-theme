@@ -9,6 +9,7 @@ Forked from [adithkumarAdi/DiscordThemes](https://github.com/adithkumarAdi/Disco
 | --- | --- |
 | `naida.css` | `wallhaven-vp3qkl_1920x1200.png` |
 | `MaiinDiscordTheme.css` | `wallhaven-9o833w_1920x1200.png` |
+| `liquid-glass.theme.css` | `wallhaven-yqv2wx.jpg` (set in `:root`) — frosted glass panels |
 
 ## Install in Vencord
 

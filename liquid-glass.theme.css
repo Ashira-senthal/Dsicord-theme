@@ -1,0 +1,99 @@
+/**
+ * @name Liquid Glass
+ * @author Ashira-senthal
+ * @version 1.0.0
+ * @description Wallpaper background with frosted, edge-lit glass panels. Tune the variables in :root.
+ */
+
+/* ============================================================
+   1. SETTINGS — change these
+   ============================================================ */
+:root {
+  /* Wallpaper (use a raw.githubusercontent.com URL) */
+  --wallpaper: url(https://raw.githubusercontent.com/Ashira-senthal/Dsicord-theme/main/wallhaven-yqv2wx.jpg);
+
+  /* Glass */
+  --glass-tint: rgba(255, 255, 255, 0.07);
+  --glass-blur: 20px;
+  --glass-saturate: 180%;
+  --glass-border: rgba(255, 255, 255, 0.22);
+  --glass-highlight: rgba(255, 255, 255, 0.42);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --glass-radius: 16px;
+
+  /* Text */
+  --text-normal: #f2f2f5;
+  --header-primary: #ffffff;
+  --text-muted: #b8bcc8;
+  --accent: #7eb8d4;
+}
+
+/* ============================================================
+   2. WALLPAPER
+   ============================================================ */
+#app-mount {
+  background-image: var(--wallpaper);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-color: #0b0b10;
+  color: var(--text-normal);
+}
+
+/* Layout layers go transparent so the wallpaper shows through */
+#app-mount [class*="app_"],
+#app-mount [class*="layers_"],
+#app-mount [class*="sidebar_"],
+#app-mount [class*="chat_"],
+#app-mount [class*="guilds_"],
+#app-mount [class*="privateChannels_"],
+#app-mount [class*="members_"],
+#app-mount [class*="standardSidebarView_"] {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* ============================================================
+   3. LIQUID GLASS SURFACES
+   Add or remove selectors here to choose which parts get glass.
+   ============================================================ */
+[class*="panels_"],          /* bottom-left user panel */
+[class*="searchBox_"],       /* search bar */
+[class*="channelTextArea_"], /* message input */
+[class*="popoutContentWrapper_"],
+[class*="userPopoutInner_"] {
+  background: var(--glass-tint) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid var(--glass-border) !important;
+  border-radius: var(--glass-radius) !important;
+  box-shadow:
+    inset 0 1px 0 var(--glass-highlight),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    var(--glass-shadow) !important;
+}
+
+/* ============================================================
+   4. READABILITY
+   Text sits on a busy image, so give headers a soft shadow.
+   ============================================================ */
+[class*="header_"] h1,
+[class*="header_"] h2,
+[class*="title_"] {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* ============================================================
+   5. SCROLLBARS
+   ============================================================ */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 100px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}

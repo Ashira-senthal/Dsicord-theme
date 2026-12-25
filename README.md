@@ -24,7 +24,7 @@ You can also paste the raw file URL into **Online themes** if you host the CSS y
 The background is set by the `background-image` line near the top of each CSS file:
 
 ```css
-background-image: url(https://raw.githubusercontent.com/Ashira-senthal/DiscordThemes/main/wallhaven-vp3qkl_1920x1200.png);
+background-image: url(https://raw.githubusercontent.com/Ashira-senthal/Dsicord-theme/main/wallhaven-vp3qkl_1920x1200.png);
 ```
 
 To use your own picture:

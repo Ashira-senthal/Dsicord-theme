@@ -3614,38 +3614,3 @@ nav[class*="privateChannels_"]>div {
 [class*="tag_"] {
     border-radius: 4px !important;
 }
-/* ============================================================
-   GLASS UI — floating surfaces
-   Appended last so these override the rules above.
-   Tune the look here.
-   ============================================================ */
-:root {
-  --glass-tint: rgba(18, 18, 26, 0.45);
-  --glass-blur: 18px;
-  --glass-saturate: 180%;
-  --glass-border: rgba(255, 255, 255, 0.22);
-  --glass-highlight: rgba(255, 255, 255, 0.4);
-  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-  --glass-radius: 14px;
-}
-
-/* Popouts, menus, tooltips, quick switcher, emoji picker, toasts,
-   plus the user panel, search bar and message input */
-[class*="popoutContentWrapper_"],
-[class*="userPopoutOuter_"],
-[class*="userPopoutInner_"],
-[class*="menu_"],
-[class*="tooltip_"],
-[class*="quickswitcher_"],
-[class*="emojiPicker_"],
-[class*="panels_"],
-[class*="searchBox_"],
-[class*="channelTextArea_"],
-.bd-toast {
-  background: var(--glass-tint) !important;
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
-  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
-  border: 1px solid var(--glass-border) !important;
-  border-radius: var(--glass-radius) !important;
-  box-shadow: inset 0 1px 0 var(--glass-highlight), var(--glass-shadow) !important;
-}
